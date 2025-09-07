@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate Resources</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Prevents theme flash during load
+        (function () {
+            try {
+                var saved = localStorage.getItem('darkMode');
+                if (saved === 'true') document.documentElement.classList.add('preload-dark');
+            } catch (e) { }
+        })();
+    </script>
+
+</head>
+
+<body>
+    <header class="header">
+        <h1>MindMate</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tracker.html">Mood Tracker</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="recommendation.html">Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="resources">
+        <h2>Mental Health Resources</h2>
+        <div class="resource-list">
+            <div class="resource-card">
+                <h3>Managing Anxiety</h3>
+                <p>Learn techniques to calm your body during anxiety attacks.</p>
+                <a href="#">Read More</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>Dealing with Depression</h3>
+                <p>Articles and videos to help you understand and cope with depression.</p>
+                <a href="#">Read More</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>Stress Relief Techniques</h3>
+                <p>Simple practices to reduce stress level in daily life.</p>
+                <a href="#">Read More</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>Sleep & Mental Health</h3>
+                <p>Understand how quality sleep affects mood and wellbeing.</p>
+                <a href="#">Read More</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2025 MindMate... All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

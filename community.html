@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Forum - MindMate</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Prevents theme flash during load
+        (function () {
+            try {
+                var saved = localStorage.getItem('darkMode');
+                if (saved === 'true') document.documentElement.classList.add('preload-dark');
+            } catch (e) { }
+        })();
+    </script>
+
+</head>
+
+<body>
+    <header class="header">
+        <h1>MindMate</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tracker.html">Mood Tracker</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="community.html" class="active">Community</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="forum">
+        <h2>Commuity Forum</h2>
+        <p>Connect, share, ad support others in a safe space</p>
+
+        <div class="forum-posts">
+            <div class="post">
+                <h3>Dealing with anxiety</h3>
+                <p>Has anyone found daily journaling helpful?</p>
+                <span class="post-meta">Posted by @Jacquez . 2 hours ago</span>
+            </div>
+
+            <div class="post">
+                <h3>Low mood lately</h3>
+                <p>What are some habits thta help lift your mood?</p>
+                <span class="post-meta">Posted by @Zhak . 5 hours ago</span>
+            </div>
+
+            <div class="post">
+                <h3>Any good sleep tips</h3>
+                <p>Struggling with isomnia. Would love some advice.</p>
+                <span class="post-meta">Posted by @James . 1 day ago</span>
+            </div>
+        </div>
+        <form class="new-post-form">
+            <h3>Start a Conversation</h3>
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Post Title" required>
+            <textarea placeholder="Write your message......" required></textarea>
+            <button type="submit">Post</button>
+        </form>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2025 MindMate... All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Your Mental Health Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Prevents theme flash during load
+        (function () {
+            try {
+                var saved = localStorage.getItem('darkMode');
+                if (saved === 'true') document.documentElement.classList.add('preload-dark');
+            } catch (e) { }
+        })();
+    </script>
+
+</head>
+
+<body>
+    <header class="header">
+        <h1>MindMate</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="tracker.html">Mood Tracker</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="recommendation.html">Tips</a></li>
+            </ul>
+        </nav>
+        <button class="dark-toggle" id="darkToggle">🌙</button>
+
+    </header>
+    <section class="hero">
+        <h2>Welcome to MindMate</h2>
+        <p>Your personal companion for better mental health.</p>
+        <a href="tracker.html" class="btn">Track Your Mood</a>
+    </section>
+    <section class="features">
+        <div class="feature">
+            <h3>Mood Tracking</h3>
+            <p>Log your daily feelings and monitor your progress</p>
+        </div>
+        <div class="feature">
+            <h3>AI Chatbot</h3>
+            <p>Talk with a supportive virtual companion anytime</p>
+        </div>
+        <div class="feature">
+            <h3>Helpful Resources</h3>
+            <p>Learn strategies to manage stress, anxiety, and more.</p>
+        </div>
+        <div class="feature">
+            <h3>Community</h3>
+            <p>Connect with others and share your journey anoymously</p>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2025 MindMate... All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

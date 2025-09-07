@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Recommendations- MindMate</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Prevents theme flash during load
+        (function () {
+            try {
+                var saved = localStorage.getItem('darkMode');
+                if (saved === 'true') document.documentElement.classList.add('preload-dark');
+            } catch (e) { }
+        })();
+    </script>
+
+</head>
+
+<body>
+    <header class="header">
+        <h1>MindMate</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tracker.html">Mood Tracker</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="recommendation.html" class="active">Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="recommendations">
+        <h2>Personalized Recommendations</h2>
+        <p>Insights and tips tailored to your mood ad activity history.</p>
+
+        <div class="rec-list">
+            <div class="rec-card">
+                <h3>Practice Daily Gratitude</h3>
+                <p>Writing 3 things you're grateful for each day can boost emotional well-being</p>
+            </div>
+
+
+            <div class="rec-card">
+                <h3>Try Guided breathing</h3>
+                <p>Breathing exercies can help calm your mind and freduce stress</p>
+            </div>
+
+
+            <div class="rec-card">
+                <h3>Recommendation Read</h3>
+                <p><a href="#">Breathing Anxiety in Everyday Life</a>- A practical guide to staying grounded</p>
+            </div>
+
+
+            <div class="rec-card">
+                <h3>Better Sleep Routine </h3>
+                <p>Stick to a consistent bedtime and reduce screen time before sleep.</p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2025 MindMate... All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

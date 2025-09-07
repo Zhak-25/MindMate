@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker - Your Mental Health Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Prevents theme flash during load
+        (function () {
+            try {
+                var saved = localStorage.getItem('darkMode');
+                if (saved === 'true') document.documentElement.classList.add('preload-dark');
+            } catch (e) { }
+        })();
+    </script>
+
+</head>
+
+<body>
+    <header class="header">
+        <h1>MindMate</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="recommendation.html">Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="tracker">
+        <h2>How Are You Feeling Today??</h2>
+        <form id="mood-form">
+            <label for="Mood">Select Your Mood.</label>
+            <select id="mood" name="mood" required>
+                <option value="">-Choose-</option>
+                <option value="happy">😊Happy</option>
+                <option value="sad">😥Sad</option>
+                <option value="anxious">😰Anxious</option>
+                <option value="angry">😖Angry</option>
+                <option value="neutral">😐Neutral</option>
+            </select>
+            <label for="note">Add a Note (optional):</label>
+            <textarea id="note" name="note" rows="4" placeholder="Write anything you'd like..."></textarea>
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2025 MindMate... All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
